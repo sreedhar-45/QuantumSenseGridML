@@ -1,0 +1,51 @@
+{
+  "config": {
+    "dataset": "uci",
+    "resample_rule": "15min",
+    "window_size": 60,
+    "stride": 10,
+    "train_ratio": 0.7,
+    "val_ratio": 0.15,
+    "batch_size": 32,
+    "encoder_epochs": 3,
+    "ae_epochs": 3,
+    "learning_rate": 0.001,
+    "weight_decay": 1e-05,
+    "hidden_dim": 64,
+    "embedding_dim": 64,
+    "latent_dim": 16,
+    "dropout": 0.2,
+    "kmeans_prototypes": 64,
+    "alpha_grid": [
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8
+    ],
+    "threshold_percentile": 95,
+    "anomaly_ratio": 0.12,
+    "random_seed": 42
+  },
+  "calibration": {
+    "alpha": 0.2,
+    "threshold": 0.5791821966895574,
+    "f1": 0.2222222222222222,
+    "auroc": 0.6819571865443426
+  },
+  "kernel_minmax": [
+    0.4836623966693878,
+    0.6814245581626892
+  ],
+  "recon_minmax": [
+    0.02377760037779808,
+    0.11743271350860596
+  ],
+  "input_shape": [
+    7,
+    60,
+    1
+  ]
+}
