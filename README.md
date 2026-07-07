@@ -9,7 +9,7 @@
 Zenodo home : sreedhar-45/QuantumSenseGridML
 
 Releases
-DOI: 10.5281/zenodo.21246266
+[DOI: 10.5281/zenodo.21246266](https://zenodo.org/records/21246266)
 
 ## Table of Contents
 
